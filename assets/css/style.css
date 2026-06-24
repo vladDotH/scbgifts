@@ -35,8 +35,8 @@ body {
 .hero-section {
   display: flex;
   align-items: center;
-  min-height: 72vh;
-  padding: 56px 0;
+  min-height: 60vh;
+  padding: 32px 0;
   background:
     linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(228, 241, 235, 0.72)),
     #f7f4ee;
@@ -45,8 +45,8 @@ body {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.12fr) minmax(220px, 0.88fr);
-  gap: 48px;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.95fr);
+  gap: 32px;
   align-items: center;
 }
 
@@ -111,11 +111,13 @@ h2 {
 .brand-mark {
   display: grid;
   place-items: center;
-  min-height: 300px;
+  width: 100%;
+  min-height: clamp(260px, 32vw, 460px);
 }
 
 .brand-mark img {
-  width: min(72%, 320px);
+  width: clamp(280px, 42vw, 620px);
+  max-width: 100%;
   height: auto;
   filter: drop-shadow(0 24px 46px rgba(32, 36, 33, 0.2));
 }
@@ -210,7 +212,7 @@ h2 {
 
   .hero-section {
     min-height: auto;
-    padding: 44px 0 52px;
+    padding: 32px 0 38px;
   }
 
   .hero-grid,
@@ -221,21 +223,25 @@ h2 {
 
   .hero-grid,
   .split-section {
-    gap: 32px;
+    gap: 8px;
   }
 
   .brand-mark {
-    min-height: 180px;
+    min-height: clamp(180px, 48vw, 300px);
     order: -1;
   }
 
   .brand-mark img {
-    width: min(48%, 180px);
+    width: clamp(220px, 82vw, 360px);
   }
 
   .info-section,
   .links-section {
-    padding: 54px 0;
+    padding: 38px 0;
+  }
+
+  .section-heading {
+    margin-bottom: 24px;
   }
 
   .link-card {
