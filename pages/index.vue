@@ -69,14 +69,19 @@
 <script setup lang="ts">
 const links = [
   {
-    title: 'СБП',
+    title: 'Совкомбанк',
     image: '/images/scbqr.png',
     href: 'https://hva.im/A8mezS',
   },
   {
-    title: 'T-Bank',
+    title: 'T-Банк',
     image: '/images/tbqr.png',
     href: 'https://tbank.ru/cf/3qYOsD4KGdp',
+  },
+  {
+    title: 'Сбер',
+    image: '/images/sberqr.png',
+    href: 'https://messenger.online.sberbank.ru/sl/90ebDy2FrBWsNr0FF',
   },
 ]
 
